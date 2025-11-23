@@ -8,6 +8,11 @@ if (new Date().getMonth() === 11) {
     event.value = new Date().getFullYear();
     day.value = new Date().getDate();
 }
+
+const maxDay = computed(() => {
+    if (event.value <= 2024) return 25;
+    return 12;
+});
 </script>
 
 <template>
@@ -36,7 +41,7 @@ if (new Date().getMonth() === 11) {
                 <span>day</span>
                 <select v-model="day" class="border-none bg-aoc-background">
                     <option
-                        v-for="optDay in [...Array(25).keys()]"
+                        v-for="optDay in [...Array(maxDay).keys()]"
                         :key="optDay + 1"
                         :value="optDay + 1"
                     >
