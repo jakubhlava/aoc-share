@@ -35,9 +35,9 @@ const { data } = useFetch(`/api/events/${route.params.year}/submissions`);
     <div>
         <SubmissionsPerParticipant
             v-if="showing === 'participants'"
-            :data="data"
+            :data="data ?? []"
         />
-        <SubmissionsPerDay v-else :data="data" />
+        <SubmissionsPerDay v-else :data="data ?? []" />
     </div>
 </template>
 

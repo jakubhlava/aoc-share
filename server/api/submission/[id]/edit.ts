@@ -1,6 +1,6 @@
 import { PrismaClient } from "@prisma/client";
 import * as zod from "zod";
-import { Session } from "next-auth";
+import type { Session } from "next-auth";
 import { getServerSession } from "#auth";
 
 const prisma = new PrismaClient();

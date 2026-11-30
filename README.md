@@ -7,7 +7,7 @@ Design heavily inspired by [Advent of Code](https://adventofcode.com/) original 
 
 ## Tech Stack
 
-- Nuxt.js 3
+- Nuxt.js 4
 - Prisma
 - PostgreSQL
 - TailwindCSS
@@ -16,8 +16,10 @@ Design heavily inspired by [Advent of Code](https://adventofcode.com/) original 
 
 ## Usage
 
-- Setup your environment by `npm install`
+- Use Node.js 22.22.3 or newer in the 22.x line (or a supported 24.15+ / 26+ release)
+- Setup your environment by `npm ci`
 - Copy all .env.\*.example files to .env.\* and fill them with your data
+- Replace the old `AUTH_ORIGIN` setting with `NEXTAUTH_URL`, including `/api/auth` (for example, `https://your-site.example/api/auth`)
 - Run `npm run dev` to start development server
 - Run `npx prisma migrate dev` to initialize DB
 - OR: Run `npm run build` to build production version

@@ -1,4 +1,4 @@
-import { Session } from "next-auth";
+import type { Session } from "next-auth";
 import { PrismaClient } from "@prisma/client";
 import { getServerSession } from "#auth";
 

@@ -1,4 +1,4 @@
-import { Session } from "next-auth";
+import type { Session } from "next-auth";
 import { getServerSession } from "#auth";
 
 export default defineEventHandler(async (event) => {
@@ -27,7 +27,7 @@ export default defineEventHandler(async (event) => {
         }),
     });
 
-    console.log(await resp.body.read());
+    console.log(await resp.text());
 
     return true;
 });

@@ -1,7 +1,7 @@
 export type SubmissionUser = {
     id: number;
     name: string;
-    displayName?: string;
+    displayName?: string | null;
 };
 
 export type SubmissionListProp = {

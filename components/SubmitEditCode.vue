@@ -48,7 +48,7 @@ const changeLanguage = async (language: string) => {
             preferredLanguage: language,
         }),
     });
-    user.value = responseData.value;
+    user.value = responseData.value ?? null;
 };
 
 const saveEdit = async () => {
@@ -66,7 +66,7 @@ const saveEdit = async () => {
 
 onMounted(async () => {
     await nextTick(async () => {
-        user.value = (await useCurrentUser()).value;
+        user.value = (await useCurrentUser()).value ?? null;
     });
     extensions.value = [
         languageMappings.get(user.value?.preferredLanguage ?? "python"),

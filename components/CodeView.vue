@@ -20,7 +20,7 @@ onMounted(async () => {
     await nextTick(async () => {
         data.value = (await useFetch(`/api/submission/${props.id}`)).data
             .value as Submission & { user: User };
-        currentUser.value = (await useCurrentUser()).value;
+        currentUser.value = (await useCurrentUser()).value ?? null;
     });
     highlightedCode.value = hljs.highlight(data.value?.content ?? "", {
         language: data.value?.language ?? "python",

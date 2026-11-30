@@ -1,4 +1,4 @@
-ARG NODE_VERSION=22.11.0
+ARG NODE_VERSION=22.23.3
 
 FROM node:${NODE_VERSION}-slim as base
 RUN apt-get update -y && apt-get install -y openssl
@@ -14,7 +14,7 @@ FROM base as build
 
 COPY package.json .
 COPY package-lock.json .
-RUN npm install --production=false
+RUN npm ci --include=dev
 
 COPY . .
 

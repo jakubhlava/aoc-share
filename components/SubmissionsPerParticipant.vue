@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import groupBy from "lodash/groupBy";
+import { groupBy } from "lodash-es";
 import type { SubmissionListProp, SubmissionUser } from "@/types/submission";
 
 const props = defineProps<{ data: SubmissionListProp[] }>();

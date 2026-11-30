@@ -1,5 +1,5 @@
 import { PrismaClient } from "@prisma/client";
-import { Session } from "next-auth";
+import type { Session } from "next-auth";
 import { getServerSession } from "#auth";
 
 const prisma = new PrismaClient();
