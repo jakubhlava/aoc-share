@@ -27,6 +27,12 @@ Design heavily inspired by [Advent of Code](https://adventofcode.com/) original 
 
 ## Contributing
 
+Run `npm test` for auth URL, Discord callback, and authenticated UI regression checks.
+After `npx prisma generate` and `npm run build`, run `npm run test:production` to
+check the built server's login, session persistence, protected APIs, submissions,
+and logout over HTTP and an HTTPS proxy configuration. This uses port 3199 and
+isolated Discord and database fixtures; it does not contact Discord or your database.
+
 Feel free to contribute to this project. If you have any questions, feel free to contact me.
 
 ## License

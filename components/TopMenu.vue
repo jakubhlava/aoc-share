@@ -20,7 +20,7 @@ const {
             >
                 [ Home ]
             </LazyNuxtLink>
-            <div v-if="error === null">
+            <div v-if="!error">
                 <LazyNuxtLink
                     to="/submissions/my"
                     class="text-aoc-link hover:text-aoc-link-focus"

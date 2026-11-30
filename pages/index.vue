@@ -10,7 +10,7 @@ const {
 <template>
     <div v-if="pending">Loading...</div>
     <div v-else>
-        <div v-if="error !== null">
+        <div v-if="error || !user">
             <p class="my-2">
                 Hello, you have to login in top right corner to be able to send
                 your solutions!

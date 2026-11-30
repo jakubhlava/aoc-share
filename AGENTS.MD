@@ -164,3 +164,5 @@ Boris Cherny (creator of Claude Code) keeps his team's file around 100 lines. Un
 
 When the user corrects your approach AND it is globally relevant and useful, not just iterating upon implementation, append a one-line rule here before ending the session. Write it concretely ("Always use X for Y"), never abstractly ("be careful with Y"). If an existing line already covers the correction, tighten it instead of adding a new one. Remove lines when the underlying issue goes away (model upgrades, refactors, process changes). Specify the part of project (subproject) where the rule applies.
 Do NOT put there any minor corrections or corrections that are locally relevant but covers only the one feature you are working on. The correction must be generic, relevant for whole project.
+
+- For auth dependency migrations, verify the production callback, cookie, session, server user lookup, and hydrated UI through reload and logout before reporting completion.

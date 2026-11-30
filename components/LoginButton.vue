@@ -10,7 +10,7 @@ const props = defineProps<{
 </script>
 
 <template>
-    <div v-if="props.error === null" class="flex gap-2 items-center">
+    <div v-if="!props.error" class="flex gap-2 items-center">
         Logged in as
         <span class="text-aoc-emph drop-shadow-aoc">
             {{ props.user?.name }}
